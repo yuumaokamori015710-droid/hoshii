@@ -2352,5 +2352,24 @@
     "checkedAt": "2026-12-02T14:20:30Z",
     "evidenceExcerpt": "主催者の公式キャンペーン詳細と規約で、QUOカードPay7,777円×5名、応募期間、公開Xアカウント、日本国内在住、18歳以上（高校生不可）、フォロー・動画視聴・指定タグ付き引用リポストを確認。商品購入・来店条件の記載なし。公式ページの応募リンクは公式Xプロフィールへ遷移し、個別ポストURLは確認できていない。",
     "entryUrl": "https://x.com/univirtualland"
+  },
+  {
+    "sourceKey": "ja-kyosai-food-harvest-2026",
+    "officialUrl": "https://social.ja-kyosai.or.jp/qa-cp/",
+    "sourceUrl": "https://social.ja-kyosai.or.jp/qa-cp/",
+    "title": "JA共済 食の実りプレゼントキャンペーン",
+    "status": "open",
+    "requirements": [],
+    "steps": [
+      "公式応募フォームでメールアドレスを登録し、届いた認証メールのURLを開く",
+      "必要事項を入力して希望賞品を選び送信する（1人1回）"
+    ],
+    "notes": [
+      "応募者情報はJAおよびJA共済連の事業・サービスの提供、案内、充実等に利用されます。"
+    ],
+    "checkedAt": "2026-12-03T13:39:55.000Z",
+    "evidenceExcerpt": "主催者の公式キャンペーンページと応募規約で、2026年12月31日17時締切、農産物3種・合計300名、フォーム応募1人1回と確認。応募ページの最初の画面でメール認証を確認。購入・会員・地域等の追加条件の記載なし。",
+    "entryUrl": "https://qa-cp.ja-kyosai.or.jp/community/form",
+    "officialImageSource": "https://social.ja-kyosai.or.jp/qa-cp/assets/images/ogp.jpg"
   }
 ]
